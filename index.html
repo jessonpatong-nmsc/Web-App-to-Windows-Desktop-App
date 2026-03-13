@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Math Desktop App</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f0f0f0;
+text-align:center;
+margin:0;
+padding:20px;
+}
+
+/* Header with logo and school name */
+
+.header{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+margin-bottom:30px;
+}
+
+.logo{
+width:80px;
+}
+
+.school-text{
+text-align:left;
+}
+
+.school-text h2{
+margin:0;
+font-size:18px;
+}
+
+.school-text p{
+margin:0;
+font-size:14px;
+}
+
+/* App container */
+
+.container{
+background:white;
+width:320px;
+margin:auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+button{
+padding:10px;
+margin:5px;
+width:60px;
+font-size:16px;
+}
+
+input{
+padding:8px;
+width:90%;
+margin-top:5px;
+}
+
+</style>
+
+<script>
+
+function add(){
+var a = parseFloat(document.getElementById("num1").value);
+var b = parseFloat(document.getElementById("num2").value);
+document.getElementById("result").innerHTML = "Result: " + (a + b);
+}
+
+function subtract(){
+var a = parseFloat(document.getElementById("num1").value);
+var b = parseFloat(document.getElementById("num2").value);
+document.getElementById("result").innerHTML = "Result: " + (a - b);
+}
+
+function multiply(){
+var a = parseFloat(document.getElementById("num1").value);
+var b = parseFloat(document.getElementById("num2").value);
+document.getElementById("result").innerHTML = "Result: " + (a * b);
+}
+
+function divide(){
+var a = parseFloat(document.getElementById("num1").value);
+var b = parseFloat(document.getElementById("num2").value);
+document.getElementById("result").innerHTML = "Result: " + (a / b);
+}
+
+</script>
+
+</head>
+
+<body>
+
+<!-- SCHOOL HEADER -->
+
+<div class="header">
+
+<img src="logo.png" class="logo">
+
+<div class="school-text">
+<h2>Northwestern Mindanao State College of</h2>
+<h2>Science and Technology</h2>
+<p>Labuyo, Tangub City</p>
+</div>
+
+</div>
+
+<h2>Simple Math Desktop App</h2>
+
+<!-- APP -->
+
+<div class="container">
+
+<input type="number" id="num1" placeholder="First Number"><br><br>
+
+<input type="number" id="num2" placeholder="Second Number"><br><br>
+
+<button onclick="add()">+</button>
+<button onclick="subtract()">-</button>
+<button onclick="multiply()">*</button>
+<button onclick="divide()">/</button>
+
+<h3 id="result">Result:</h3>
+
+</div>
+
+</body>
+</html>
